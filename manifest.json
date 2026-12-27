@@ -1,8 +1,8 @@
 {
-  "version": "4.1",
-  "patch_url": "https://github.com/darksupply/angi-desktop/releases/download/v4.1/angi-patch-v4.1.zip",
-  "patch_sha256": "b6da1ebe4d486a79050b516a450dfda4012d837c5193eb2569684a925d7a9946",
-  "notes": "Wolken-Sprechblase und eingebauter Auto-Updater.",
-  "min_version": "4.0",
-  "full_zip_url": "https://github.com/darksupply/angi-desktop/releases/tag/v4.1"
+  "version": "4.2",
+  "patch_url": "https://github.com/darksupply/angi-desktop/releases/download/v4.2/angi-patch-v4.2.zip",
+  "patch_sha256": "d9df0e2e75e02b7c502849f920a2c7a88203d20526c10dde0a0d8649836721f5",
+  "notes": "Auto-Update laeuft jetzt ueber GitHub. Letzter Patch von Hand, danach meldet sich Angi selbst.",
+  "min_version": "4.1",
+  "full_zip_url": "https://github.com/darksupply/angi-desktop/releases/tag/v4.2"
 }
